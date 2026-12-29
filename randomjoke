@@ -1,0 +1,27 @@
+#!/bin/bash
+
+read -p "[1] ¿Seguro de que quieres ejecutar esto? Va a eliminar \"/\" [y/n]: " respuesta
+
+if [[ "$respuesta" == "n" || "$respuesta" == "N" ]]; then
+    echo "[2] Feliz día de los inocentes, ¡no iba a eliminar nada!"
+    exit 0
+fi
+
+if [[ "$respuesta" == "y" || "$respuesta" == "Y" ]]; then
+    echo "[2] ok... tu lo pediste..."
+    sleep 1
+    echo "[3] espera... ¿y mi teclado?"
+    sleep 15
+    echo "[4] no lo encuentro..."
+    sleep 15
+    echo "[5] YA LO TENGO, AHORA SI"
+    sleep 0.25
+    echo "[6] eliminar raíz del usuario por favor sistema"
+    sleep 0.5
+    echo "ERROR. Comando \"eliminar\" no encontrado"
+    sleep 0.25
+    echo "[7] NOOOOOOOOOO"
+    sleep 0.01
+    echo "Computy (dev del comando): este comando es por el día de los inocentes. este no es un malware, no te preocupes querido usuario."
+fi
+
